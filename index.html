@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Spotify | With Prince</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="leftbox">
+            <div class="close invert ">
+                <img src="./ImgFolder/close.svg" alt="close">
+            </div>
+            <div class="header p-1 bg-grey ">
+                <div class="logo"><img class="invert" src="./ImgFolder/spotify.png" alt="spotify"></div>
+                <ul class="invert">
+                    <li><img src="./ImgFolder/home.png" alt="home">Home</li>
+                    <li><img src="./ImgFolder/search.png" alt="search">Search</li>
+                </ul>
+            </div>
+
+            <div class="library p-1 bg-grey">
+                <div class="heading invert">Your Library</div>
+
+                <div class="songList">
+                    <ul class="invert">
+                        <!-- <li>
+                            <img src="./ImgFolder/music.svg" alt="">
+                            <div class="info">
+                                <div>Song Name</div>
+                                <div>Song Artist</div>
+                            </div>
+                            <span class="playNow">Play Now</span>
+                            <img src="./ImgFolder/play.svg" alt="">
+                        </li> -->
+                    </ul>
+                </div>
+
+                <!-- 
+                <div class="createList p-1">
+                    <p class="text">Create your first playlist</p>
+                    <p class="para">It's easy , we will help you</p>
+                    <button class="createListButton">Create playlist</button>
+                </div>
+
+                <div class="createList p-1">
+                    <p class="text">Lets find some podcast to follow</p>
+                    <p class="para">we will keep you updated on new episode</p>
+                    <button class="createListButton">Browse podcast</button>
+                </div> -->
+
+
+                <div class="footer">
+                    <div class="list1">
+                        <ul>
+                            <li><a href="https://www.spotify.com/in-en/legal/end-user-agreement/">Legal</a></li>
+                            <li><a href="https://www.spotify.com/in-en/safetyandprivacy">Safety & Private Center</a>
+                            </li>
+                            <li><a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy </a></li>
+                            <li><a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a></li>
+                        </ul>
+                    </div>
+                    <div class="list2">
+                        <ul>
+                            <li><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a></li>
+                            <li><a href="https://www.spotify.com/in-en/accessibility">Accessibility</a></li>
+                        </ul>
+                        <div class="cookies"><a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="rigthbox rounded">
+
+            <div class="rightHeader">
+
+
+                <div class="hamburgerContainer invert">
+                    <img class="hamburger" style="height: 40px; width: 40px;" src="./ImgFolder/hamburger.svg" alt="">
+                    <img src="./ImgFolder/left.png" alt="left">
+                    <img src="./ImgFolder/right.png" alt="right">
+                </div>
+                <div class="btn">
+                    <button class="signUp">Sign Up</button>
+                    <button class="Login">Login</button>
+                </div>
+            </div>
+
+            <div class="rightbottom bg-grey">
+                <h2 class="cardHeading invert">Spotify Playlist</h2>
+
+                <div class="cardContainer">
+                    
+                </div>
+
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle"></div>
+                    </div>
+                    <div class="abovebar">
+                        <div class="songInfo invert"></div>
+                        <div class="songButton invert">
+                            <img id="previous" src="./ImgFolder/prevsong.svg" alt="previous">
+                            <img id="playBtn" src="./ImgFolder/play.svg" alt="play">
+                            <img id="next" src="./ImgFolder/nextsong.svg" alt="next">
+                        </div>
+                        <div class="timeVol">
+
+                            <div class="songTime invert"></div>
+                            <div class="volume invert"><img class="volbtn" src="./ImgFolder/volume.svg" alt="">
+                                <div class="range">
+                                    <input type="range" name="volume">
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

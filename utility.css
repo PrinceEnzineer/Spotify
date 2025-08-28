@@ -1,0 +1,20 @@
+.bg-black{
+    background-color: black;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.bg-grey{
+    border-radius: 10px;
+    background-color: rgb(46, 45, 45);
+}
+
+.p-1{
+    padding: 15px;
+}
+
+.rounded{
+    border: 5px solid black;
+}
